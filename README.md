@@ -362,17 +362,7 @@ If you create a significant fork or derivative project, please consider clearly 
 
 Although this is primarily a personal project, I may be open to welcoming a **principal co-creator**.
 
-This would only be considered for someone who:
-
-* has strong technical skills;
-* is genuinely interested in the project;
-* understands the existing architecture;
-* is willing to contribute meaningfully;
-* can bring the project further than I would be willing to do alone.
-
-If you are seriously interested in becoming a principal co-creator, you can contact me through GitHub.
-
-Please do not contact me simply to request basic support or ask me to implement features for you.
+Open to feedback and contributions via GitHub issues
 
 ---
 
