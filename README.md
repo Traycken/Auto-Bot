@@ -360,9 +360,7 @@ If you create a significant fork or derivative project, please consider clearly 
 
 ## Collaboration
 
-Although this is primarily a personal project, I may be open to welcoming a **principal co-creator**.
-
-Open to feedback and contributions via GitHub issues
+Although this is primarily a personal project, I may be open to feedback and contributions via GitHub issues.
 
 ---
 
