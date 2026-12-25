@@ -1,7 +1,6 @@
 # 🌳 Directory Tree (DT.md)
 
 > 📊 **Arborescence complète du dépôt**, avec poids et lignes de code par fichier.
-> Synchronisé et mis à jour automatiquement avec [Auto-Github](https://github.com/Traycken/Auto-Github).
 
 🕒 **Dernière mise à jour :** `02/09/2026 à 17:03:35`  
 📁 **Total Fichiers :** `120 fichiers` • 📝 **Lignes de code :** `30 168 lignes` • 💾 **Poids total :** `2.76 MB`
@@ -185,5 +184,3 @@
 | *(sans extension)* | 1 | 30 | 291 B |
 | **TOTAL** | **120** | **30 168** | **2.76 MB** |
 
----
-*Généré automatiquement par [Auto-Github](https://github.com/Traycken/Auto-Github)*
